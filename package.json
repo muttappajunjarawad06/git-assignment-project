@@ -4,10 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-  "start": "node app.js",
-  "build": "node --check app.js",
-  "test": "node --check app.js"
-
+    "start": "node app.js",
+    "build": "node --check app.js",
+    "test": "node --check app.js"
   },
   "repository": {
     "type": "git",
@@ -25,4 +24,3 @@
     "express": "^5.3.0"
   }
 }
-
